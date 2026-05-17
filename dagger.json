@@ -1,6 +1,6 @@
 {
   "name": "book",
-  "engineVersion": "v0.19.2",
+  "engineVersion": "v0.20.8",
   "sdk": {
     "source": "python"
   },

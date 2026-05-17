@@ -11,7 +11,7 @@ class Book:
         """Returns a base image"""
         return (
             dag.container()
-            .from_("python:3.11")
+            .from_("python:3.13")
             .with_exec(["sh", "-c", "apt-get update && apt-get install -y libpq-dev"])
             .with_directory("/app", source)
             .with_workdir("/app")
